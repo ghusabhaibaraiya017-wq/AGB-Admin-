@@ -23,6 +23,8 @@ jobs:
         env:
           VITE_SUPABASE_URL: https://warduymbxwgzzldcchwb.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_KO0Fsc6IEIoqvbuy7_EfVg_XLSPKOBL
+      - name: Add GitHub Pages SPA fallback
+        run: cp dist/index.html dist/404.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
